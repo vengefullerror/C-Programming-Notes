@@ -1,6 +1,9 @@
+#include <stdio.h>
+int main(){
+    int a;    
 // INSTRUCTIONS 
 /*
-these are statementsin a program 
+these are statements in a program 
 
 TYPES
 
@@ -12,14 +15,19 @@ TYPES
     VALID 
     int a = 10;
     int b = a;
-    int c = b + 1; 
+    int c = b + 1;
     int d = 1, e;
+     
+    int a, b, c;
+    a = b = c = 1;
 
     INVALID
     int a = 10;
     int b = a;
     int c = b + 2;
     int d = 2, e;
+
+    int a,b,c = 1;
 
 2. Arithmetic instructions 
 
@@ -50,3 +58,5 @@ TYPES
 >Control instructions are used to control the flow of execution in a program.
 
 */
+return 0;
+}
