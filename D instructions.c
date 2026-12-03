@@ -51,11 +51,43 @@ TYPES
     a = bc
     a = b^c
 
-    NOTE: pow(x,y)for x to the power y
+    NOTE: pow(x,y)for x to the power 
+    
+    Modulus operator % 
+    Returns Remainder of int 
+    3%2 = 1
+    -3%2 = -1
+
+    Type Conversion 
+    int op with int = int
+    int op with float = float
+    float op with float = float
+
+    Operator precedence
+    first *, /, % 
+    then +, -
+    then =  
+    ex
+    a = b + c * d; // c*d is evaluated first then added to b and assigned to a
+    
+    Associativity (for operators with same precedence) 
+    left to right
+    ex
+    x = a*b/c*d; // a*b is evaluated first then divided by c and then multiplied by d and assigned to x
     
 3. Control instructions
 
->Control instructions are used to control the flow of execution in a program.
+    Used to determine flow of program
+    a. sequence control
+       sequence control is the default control flow of a program. It executes statements in the order they are written.
+    
+    b. decision control
+        
+    c. loop control
+
+    d. case control
+    
+
 
 */
 return 0;
