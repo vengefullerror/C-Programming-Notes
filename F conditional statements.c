@@ -26,6 +26,7 @@ if(age >= 18){
 else{
     printf("not adult\n");
 }
+//this program will check the age and print whether the person is an adult or not based on the age entered by the user.
 
 // 2. else-if
 /*
@@ -54,14 +55,17 @@ else if(age >= 13 && age < 18) {
 else{
     printf("child\n");
 }
+//this program will check the age and print whether the person is an adult, teenager or child based on the age entered by the user.
 
 // 3. switch-case
 /*
 syntax:
-switch(expression){
+switch(expression)
+{
     case value1:
         //code to be executed if expression equals value1
         break;
+
     case value2:
         //code to be executed if expression equals value2
         break;
@@ -100,6 +104,7 @@ case 4:
     default:
         printf("Invalid day\n");
 }
+//this program will take a number from 1 to 7 as input and print the corresponding day of the week. If the input is not in the range of 1 to 7, it will print "Invalid day".
 
 /*properties of switch-case:
 1. The expression in switch must be an integer or character.
@@ -112,3 +117,4 @@ case 4:
 */  
 return 0;
 }
+ 
