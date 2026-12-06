@@ -78,5 +78,34 @@ do{
 }while(j <= 10);
 //this loop will print numbers from 0 to 10
 
+// Break statement :
+/*
+The break statement is used to exit a loop prematurely.
+*/
+//example:
+printf("Its break statement example\n");
+for (int i=1; i<=10; i++){
+    if (i == 5){
+        break; //exit the loop when i is 5
+    }
+    printf("%d\n", i);
+}
+//note : the break statement can also be used to exit nestted loops and switch statements.
+
+//Continue statement :
+/*
+The continue statement is used to skip the current iteration of a loop and move to the next iteration
+*/
+//example:
+printf("Its continue statement example\n");
+for (int i=1; i<=10; i++){
+    if (i == 5){
+        continue; //skip the current iteration when i is 5
+    }
+    printf("%d\n", i);
+}
+
+
+
 return 0;
 }
